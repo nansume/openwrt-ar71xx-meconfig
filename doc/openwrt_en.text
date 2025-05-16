@@ -1,0 +1,16 @@
+#################################################
+#####  OpenWrt [forbidden,utf-8,ipv6,ipv4]  #####
+#################################################
+
+# OpenWrt Project: Network basics /etc/config/network [forbidden,gzip,utf-8,ipv6,ipv4,ssl]
+http://openwrt.org/docs/guide-user/base-system/basic-networking
+# OpenWrt Project: DNS and DHCP configuration /etc/config/dhcp [forbidden,gzip,utf-8,ipv6,ipv4,ssl]
+http://openwrt.org/docs/guide-user/base-system/basic-dhcp
+# OpenWrt Project: Wi-Fi /etc/config/wireless [forbidden,gzip,utf-8,ipv6,ipv4,ssl]
+http://openwrt.org/docs/guide-user/base-system/basic-wireless
+# Router vs Switch vs Gateway and why NAT influences this decision [forbidden,gzip,utf-8,ipv6,ipv4,ssl]
+http://openwrt.org/docs/guide-user/network/switch_router_gateway_and_nat
+# OpenWrt Project: Static Routes [forbidden,gzip,utf-8,ipv6,ipv4,ssl]
+http://openwrt.org/docs/guide-user/network/routes_configuration
+# Changing Your MAC Address/Linux - Wikibooks [gzip,utf-8,ssl,ipv6,ipv4]
+http://en.m.wikibooks.org/wiki/Changing_Your_MAC_Address/Linux

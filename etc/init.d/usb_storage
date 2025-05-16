@@ -1,0 +1,4 @@
+#!/bin/sh
+/bin/mount -t ext4 /dev/sda2 /opt
+/bin/mount -t ext4 /dev/sda3 /home
+/sbin/swapon /dev/sda1

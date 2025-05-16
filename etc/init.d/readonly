@@ -1,0 +1,19 @@
+#!/bin/sh /etc/rc.common
+
+START=98
+start() {
+  mount -io remount,ro /
+  #mount -io remount,ro rootfs /
+  mount -io remount,ro /proc/
+  mount -io remount,ro /sys/
+  mount -io remount,ro /tmp/
+  mount -io remount,ro /overlay/
+  mount -io remount,ro /dev/
+  mount -io remount,ro /dev/pts/
+  mount -io remount,ro /sys/kernel/debug/
+}
+
+stop() {
+  mount -io remount,rw /overlay/
+  mount -io remount,rw /
+}
